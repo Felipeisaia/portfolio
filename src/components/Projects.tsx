@@ -29,8 +29,8 @@ const projects = [
     title: "Portfólio Pessoal",
     tech: "React • Next.js • Tailwind",
     description: "Este site! Animações fluidas, performance e design responsivo moderno.",
-    siteLink: "#",
-    repoLink: "https://github.com/seu-usuario/portfolio",
+    siteLink: "https://portfolio-henna-beta-69.vercel.app/",
+    repoLink: "https://github.com/Felipeisaia/portfolio",
     image: "/images/portfolio.png",
     color: "bg-cyan-500"
   },
