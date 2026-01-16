@@ -32,7 +32,7 @@ export default function Contact() {
         <FadeIn delay={0.6}>
           <div className="flex justify-center gap-6 text-slate-500 mb-12">
               <a href="https://github.com/Felipeisaia" target="_blank" className="text-2xl hover:text-white transition hover:-translate-y-1"><FaGithub /></a>
-              <a href="https://www.linkedin.com/in/felipe-isaia-1abb4b37b/" target="_blank" className="text-2xl hover:text-white transition hover:-translate-y-1"><FaLinkedin /></a>
+              <a href="https://www.linkedin.com/in/felipeisaia/" target="_blank" className="text-2xl hover:text-white transition hover:-translate-y-1"><FaLinkedin /></a>
               <a href="https://www.instagram.com/felipeisaia1/" target="_blank" className="text-2xl hover:text-white transition hover:-translate-y-1"><FaInstagram /></a>
           </div>
         </FadeIn>

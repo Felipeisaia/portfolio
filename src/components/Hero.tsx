@@ -6,7 +6,6 @@ export default function Hero() {
   return (
     <section id="about" className="min-h-screen flex items-center justify-center bg-slate-950 text-white relative overflow-hidden">
       
-      {/* --- FUNDO AURORA --- */}
       <div className="absolute -top-20 -left-20 w-96 h-96 bg-purple-600/30 rounded-full blur-[100px] opacity-50 animate-pulse"></div>
       <div className="absolute top-1/3 right-10 w-80 h-80 bg-cyan-500/20 rounded-full blur-[100px] opacity-50 animate-pulse delay-1000"></div>
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-blue-600/10 rounded-full blur-[120px] pointer-events-none"></div>
@@ -37,7 +36,6 @@ export default function Hero() {
         
         <FadeIn delay={0.6}>
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-            {/* O BOTÃO QUE ROLA PARA O CONTATO */}
             <Link 
               href="#contact" 
               className="px-8 py-4 bg-cyan-500 text-slate-950 rounded-full font-bold hover:bg-cyan-400 transition hover:shadow-lg hover:shadow-cyan-500/25 w-full sm:w-auto text-center"
@@ -49,7 +47,7 @@ export default function Hero() {
                <a href="https://github.com/Felipeisaia" target="_blank" className="p-4 bg-slate-800 rounded-full hover:bg-slate-700 transition hover:text-cyan-400">
                  <FaGithub size={24} />
                </a>
-               <a href="https://www.linkedin.com/in/felipe-isaia-1abb4b37b/" target="_blank" className="p-4 bg-slate-800 rounded-full hover:bg-slate-700 transition hover:text-cyan-400">
+               <a href="https://www.linkedin.com/in/felipeisaia/" target="_blank" className="p-4 bg-slate-800 rounded-full hover:bg-slate-700 transition hover:text-cyan-400">
                  <FaLinkedin size={24} />
                </a>
             </div>
